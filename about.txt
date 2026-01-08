@@ -1,0 +1,3 @@
+Name: Digvijay
+Favorite Programming Language: JavaScript
+What I learned: How to create a Git repository, make commits, and push code to GitHub
